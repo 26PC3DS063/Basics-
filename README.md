@@ -1,0 +1,2 @@
+# Basics-
+Prime number 
