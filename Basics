@@ -1,0 +1,26 @@
+#include<stdio.h>
+int main(){
+int n,i,isprime=1;
+ print("enter n value:");
+ scanf("%d",&n);
+if(n<=1){
+ isprime==0;
+}
+else{
+ for(i=2;i*i<=n;i++){
+   for(n%i==0){
+    is prime=0;  
+     break;
+
+}
+
+ }
+
+}
+if(is prime)
+  printf("%d is a prime number.\n");
+else
+  printf("%d is a not a prime number.\n
+);
+return 0;
+}
